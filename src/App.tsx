@@ -94,9 +94,7 @@ export default function App() {
             Salesforce orgs that are secure, scalable, and built to last.
           </p>
           <p className="about-text">
-            I built the SF Tech Debt Assessor — a free, read-only tool that automatically scans any Salesforce
-            org across 629 checks in 33 categories and delivers a scored, actionable health report in under
-            5 minutes. No manual work, no guesswork.
+            I built Salesforce Org Clarity — a free, read-only tool that covers technical debt, security, sharing &amp; visibility, AI readiness, adoption &amp; usage, and configuration health across 600+ checks in 33 categories. No manual work, no guesswork.
           </p>
         </div>
       </section>
@@ -120,7 +118,7 @@ export default function App() {
       {/* ── TOOL ── */}
       <section className="section" id="tool">
         <div className="section-inner">
-          <h2 className="section-title">SF Tech Debt Assessor</h2>
+          <h2 className="section-title">Salesforce Org Clarity</h2>
           <p className="section-sub">
             A free, read-only web app that connects to any Salesforce org via OAuth and runs a comprehensive
             automated health assessment — no manual work required.
@@ -129,7 +127,7 @@ export default function App() {
             <div className="tool-left">
               <div className="tool-stats">
                 {[
-                  { value: '629', label: 'Checks' },
+                  { value: '600+', label: 'Checks' },
                   { value: '33', label: 'Categories' },
                   { value: '100%', label: 'Read-Only' },
                   { value: '< 5 min', label: 'To Complete' },
@@ -199,7 +197,7 @@ export default function App() {
       <section className="cta-section">
         <div className="section-inner">
           <h2 className="cta-title">Ready to assess your org?</h2>
-          <p className="cta-sub">Run a free 629-check assessment in under 5 minutes — no installation, no data stored.</p>
+          <p className="cta-sub">Run a free 600+ check assessment in under 5 minutes — no installation, no data stored.</p>
           <div className="hero-actions">
             <a href={TOOL_URL} target="_blank" rel="noreferrer" className="btn-primary">Run a Free Assessment</a>
             <a href={LINKEDIN} target="_blank" rel="noreferrer" className="btn-secondary">Connect on LinkedIn</a>
